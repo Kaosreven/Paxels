@@ -14,18 +14,19 @@ public class CreativeListener {
 
     @EventListener
     public void onTabInit(TabRegistryEvent event){
-        Paxels = new SimpleTab(MOD_ID.id("paxels"), ItemListener.Iron_Paxel);
+        Paxels = new SimpleTab(MOD_ID.id("paxels"), ItemListener.IronPaxel);
         event.register(Paxels);
-        Paxels.addItem(new ItemStack(ItemListener.Wood_Paxel, 1));
-        Paxels.addItem(new ItemStack(ItemListener.Stone_Paxel, 1));
-        Paxels.addItem(new ItemStack(ItemListener.Iron_Paxel, 1));
-        Paxels.addItem(new ItemStack(ItemListener.Gold_Paxel, 1));
-        Paxels.addItem(new ItemStack(ItemListener.Diamond_Paxel, 1));
+        Paxels.addItem(new ItemStack(ItemListener.WoodPaxel, 1));
+        Paxels.addItem(new ItemStack(ItemListener.StonePaxel, 1));
+        Paxels.addItem(new ItemStack(ItemListener.IronPaxel, 1));
+        Paxels.addItem(new ItemStack(ItemListener.GoldPaxel, 1));
+        Paxels.addItem(new ItemStack(ItemListener.DiamondPaxel, 1));
         if (FabricLoader.getInstance().isModLoaded("aether")) {
-            Paxels.addItem(new ItemStack(ItemListener.Skyroot_Paxel, 1));
-            Paxels.addItem(new ItemStack(ItemListener.Holystone_Paxel, 1));
-            Paxels.addItem(new ItemStack(ItemListener.Zanite_Paxel, 1));
-            Paxels.addItem(new ItemStack(ItemListener.Gravitite_Paxel, 1));
+            Paxels.addItem(new ItemStack(ItemListener.SkyrootPaxel, 1));
+            Paxels.addItem(new ItemStack(ItemListener.HolystonePaxel, 1));
+            Paxels.addItem(new ItemStack(ItemListener.ZanitePaxel, 1));
+            Paxels.addItem(new ItemStack(ItemListener.GravititePaxel, 1));
+            Paxels.addItem(new ItemStack(ItemListener.ValkyriePaxel, 1));
         }
     }
 }

@@ -13,16 +13,17 @@ public class TextureListener {
         setItemTextures();
     }
     public static void setItemTextures() {
-        ItemListener.Wood_Paxel.setTexture(of(MOD_ID, "item/Wood_Paxel"));
-        ItemListener.Stone_Paxel.setTexture(of(MOD_ID, "item/Stone_Paxel"));
-        ItemListener.Iron_Paxel.setTexture(of(MOD_ID, "item/Iron_Paxel"));
-        ItemListener.Gold_Paxel.setTexture(of(MOD_ID, "item/Gold_Paxel"));
-        ItemListener.Diamond_Paxel.setTexture(of(MOD_ID, "item/Diamond_Paxel"));
+        ItemListener.WoodPaxel.setTexture(of(MOD_ID, "item/WoodPaxel"));
+        ItemListener.StonePaxel.setTexture(of(MOD_ID, "item/StonePaxel"));
+        ItemListener.IronPaxel.setTexture(of(MOD_ID, "item/IronPaxel"));
+        ItemListener.GoldPaxel.setTexture(of(MOD_ID, "item/GoldPaxel"));
+        ItemListener.DiamondPaxel.setTexture(of(MOD_ID, "item/DiamondPaxel"));
         if (FabricLoader.getInstance().isModLoaded("aether")) {
-            ItemListener.Skyroot_Paxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/Skyroot_Paxel"));
-            ItemListener.Holystone_Paxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/Holystone_Paxel"));
-            ItemListener.Zanite_Paxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/Zanite_Paxel"));
-            ItemListener.Gravitite_Paxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/Gravitite_Paxel"));
+            ItemListener.SkyrootPaxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/SkyrootPaxel"));
+            ItemListener.HolystonePaxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/HolystonePaxel"));
+            ItemListener.ZanitePaxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/ZanitePaxel"));
+            ItemListener.GravititePaxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/GravititePaxel"));
+            ItemListener.ValkyriePaxel.setTexture(of(MOD_ID, "item/ModCompat/Aether/ValkyriePaxel"));
         }
     }
 }
