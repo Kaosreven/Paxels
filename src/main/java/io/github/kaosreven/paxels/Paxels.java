@@ -6,10 +6,17 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
 
 public class Paxels implements ModInitializer {
+    public static boolean isAetherPresent = FabricLoader.getInstance().isModLoaded("aether");
+    public static boolean isBTWPresent = FabricLoader.getInstance().isModLoaded("wolves");
+    public static boolean isAetherExPresent = FabricLoader.getInstance().isModLoaded("aetherex");
+
     @Override
     public void onInitialize() {
-        if (FabricLoader.getInstance().isModLoaded("aether") && FabricLoader.getInstance().getEnvironmentType() == EnvType.CLIENT) {
+        if (isAetherPresent && FabricLoader.getInstance().getEnvironmentType() == EnvType.CLIENT) {
             LoreListener.registerAetherLore();
+        }
+        if (isAetherExPresent && FabricLoader.getInstance().getEnvironmentType() == EnvType.CLIENT) {
+            LoreListener.registerAetherExLore();
         }
     }
 }

@@ -185,6 +185,15 @@ dependencies {
             transitive = false
         }
     }
+
+    if (project.hasProperty("btw_version")) {
+        modImplementation("maven.modrinth:better-than-wolves-legacy-unofficial:${project.btw_version}-b1.7.3") {
+            transitive = false
+        }
+    }
+
+
+    modImplementation(files("lib/aetherex-1.1.0.jar"))
 }
 
 processResources {

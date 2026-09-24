@@ -15,6 +15,10 @@ public class LoreListener {
         lores.add(new GuiLore.Lore(ItemListener.HolystonePaxel, "Holystone Paxel", "All in one", "multipurpose tool.", "Randomly gives", "extra ambrosium.", "Slow Speed", "Average Uses", 2));
         lores.add(new GuiLore.Lore(ItemListener.ZanitePaxel, "Zanite Paxel", "All in one", "multipurpose tool.", "Power increases", "with damage.", "Normal Speed", "Many Uses", 2));
         lores.add(new GuiLore.Lore(ItemListener.GravititePaxel, "Gravitite Paxel", "All in one", "multipurpose tool.", "Right click will", "lift blocks.", "Fast Speed", "Very Many Uses", 2));
-        lores.add(new GuiLore.Lore(ItemListener.ValkyriePaxel, "Valkyrie Paxel", "A powerful multitool.", "Forged by combining", "all the tools of", "the Valkyries.", "Has extended reach.", "", 2));
+        lores.add(new GuiLore.Lore(ItemListener.ValkyriePaxel, "\247aValkyrie Paxel", "A powerful multitool.", "Forged by combining", "all the tools of", "the Valkyries.", "Has extended reach.", "", 2));
+    }
+
+    public static void registerAetherExLore() {
+        lores.add(new GuiLore.Lore(ItemListener.PhoenixPaxel, "\247aPhoenix Paxel", "Smelts all stuff.", "Yay!", "", "", "", "", 2));
     }
 }
