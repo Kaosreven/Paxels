@@ -2,7 +2,6 @@ package io.github.kaosreven.paxels.events;
 
 import io.github.kaosreven.aetherex.item.AetherExItems;
 import net.mine_diver.unsafeevents.listener.EventListener;
-import net.minecraft.block.Block;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.modificationstation.stationapi.api.event.recipe.RecipeRegisterEvent;
@@ -12,16 +11,13 @@ import net.modificationstation.stationapi.api.registry.ItemRegistry;
 import net.modificationstation.stationapi.api.tag.TagKey;
 import net.modificationstation.stationapi.api.util.Identifier;
 
-import java.util.Objects;
-
 import static io.github.kaosreven.paxels.Paxels.*;
 import static net.kozibrodka.wolves.events.RecipeListener.addAnvilRecipe;
 
 public class RecipeListener {
     @EventListener
     public void registerRecipes(RecipeRegisterEvent event) {
-        RecipeRegisterEvent.Vanilla type = RecipeRegisterEvent.Vanilla.fromType(event.recipeId);
-        if (Objects.requireNonNull(type) == RecipeRegisterEvent.Vanilla.CRAFTING_SHAPED) {
+        if (event.recipeId.equals(RecipeRegisterEvent.Vanilla.CRAFTING_SHAPED.type())) {
             CraftingRegistry.addShapedRecipe(new ItemStack(ItemListener.WoodPaxel, 1), "ABC", " Y ", " Y ", 'A', Item.WOODEN_AXE, 'B', Item.WOODEN_PICKAXE, 'C', Item.WOODEN_SHOVEL, 'Y', TagKey.of(ItemRegistry.KEY, Identifier.of("c:sticks/wooden")));
             CraftingRegistry.addShapedRecipe(new ItemStack(ItemListener.StonePaxel, 1), "ABC", " Y ", " Y ", 'A', Item.STONE_AXE, 'B', Item.STONE_PICKAXE, 'C', Item.STONE_SHOVEL, 'Y', TagKey.of(ItemRegistry.KEY, Identifier.of("c:sticks/wooden")));
             CraftingRegistry.addShapedRecipe(new ItemStack(ItemListener.IronPaxel, 1), "ABC", " Y ", " Y ", 'A', Item.IRON_AXE, 'B', Item.IRON_PICKAXE, 'C', Item.IRON_SHOVEL, 'Y', TagKey.of(ItemRegistry.KEY, Identifier.of("c:sticks/wooden")));
