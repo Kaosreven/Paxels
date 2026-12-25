@@ -7,14 +7,13 @@ import paulevs.bhcreative.api.SimpleTab;
 import paulevs.bhcreative.registry.TabRegistryEvent;
 
 import static io.github.kaosreven.paxels.Paxels.*;
-import static io.github.kaosreven.paxels.events.ItemListener.MOD_ID;
 
 public class CreativeListener {
     public static CreativeTab Paxels;
 
     @EventListener
     public void onTabInit(TabRegistryEvent event){
-        Paxels = new SimpleTab(MOD_ID.id("paxels"), ItemListener.IronPaxel);
+        Paxels = new SimpleTab(NAMESPACE.id("paxels"), ItemListener.IronPaxel);
         event.register(Paxels);
         Paxels.addItem(new ItemStack(ItemListener.WoodPaxel, 1));
         Paxels.addItem(new ItemStack(ItemListener.StonePaxel, 1));
